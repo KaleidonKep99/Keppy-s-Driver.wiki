@@ -6,5 +6,5 @@ The configurator doesn't open, or if it opens, all the values are filled with bl
 2. Go to *HKEY_CURRENT_USER\SOFTWARE\Keppy's Driver*, and delete it. (Right click on *Keppy's Driver*, and *Delete*)
 3. Reinstall Keppy's Driver.
 
-### The driver is *still* not working?
+### Is the driver *still* not working?
 Please report the error here: [Keppy's Driver Issues] (https://github.com/KaleidonKep99/Keppy-s-Driver/issues)
