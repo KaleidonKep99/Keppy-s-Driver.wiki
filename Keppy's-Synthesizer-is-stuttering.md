@@ -1,5 +1,5 @@
 # Problem
-Keppy's Driver makes the audio stutter, how can I fix this?
+Keppy's Synthesizer makes the audio stutter, how can I fix this?
 
 ## Fix
 For XAudio users:
