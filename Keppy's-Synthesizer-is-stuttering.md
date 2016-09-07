@@ -13,4 +13,4 @@ For DirectSound users:
 2. Try updating your DirectX files through the *DirectX Web Installer*. (You can trigger that by reinstalling Keppy's Driver)
 
 ### Is the driver *still* not working?
-Please report the error here: [Keppy's Driver Issues] (https://github.com/KaleidonKep99/Keppy-s-Driver/issues)
+Please report the error here: [Keppy's SynthesizerIssues] (https://github.com/KaleidonKep99/Keppy-s-Synthesizer/issues)
