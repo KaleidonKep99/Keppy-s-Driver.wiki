@@ -1,8 +1,17 @@
+# Problem
+The audio is clipping when there are a lot of notes playing at the same time.
+
 This seems to be an issue with Windows itself, CoolSoft VirtualMIDISynth seems to be affected too.
 
 Microsoft did some changes to WASAPI (Windows Audio Session API), which influenced the audio quality on some apps, including BASS-based ones.
 
-You can fix the issue by adding LoudMax to the following folder: **"%userprofile%\Keppy's Synthesizer"**
+## Fix 1
+Update to Windows 10 Creators Update, or downgrade to Windows 10 RTM.
 
-LoudMax page: http://loudmax.blogspot.com/
-*(Download both WIN32 and WIN64, if you're using a x64 OS, and extract them to the folder. If you're using a x86 OS, download the WIN32 version only, and extract it to the folder.)
+## Fix 2
+1. Open the *Keppy's Synthesizer Configurator* tool.
+2. Go to **Tools** > **LoudMax installation**.
+3. Click **Install**.
+
+### Is the driver *still* not working?
+Please report the error here: [Keppy's Driver Issues](https://github.com/KaleidonKep99/Keppy-s-Synthesizer/issues)
