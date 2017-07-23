@@ -7,4 +7,4 @@ The configurator doesn't open, or if it opens, all the values are filled with bl
 3. Reinstall Keppy's Driver.
 
 ## Is the driver *still* not working?
-Please report the error here: [Keppy's Driver Issues] (https://github.com/KaleidonKep99/Keppy-s-Synthesizer/issues)
+Please report the error here: [Issues](https://github.com/KaleidonKep99/Keppy-s-Synthesizer/issues)
