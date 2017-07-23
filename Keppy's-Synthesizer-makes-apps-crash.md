@@ -6,5 +6,5 @@ Whenever I run an app that uses Keppy's Synthesizer by default, or I set it as d
 2. Check if the EV buffer size is set correctly. You can check that by going to the **Settings tab** > **MIDI events parser settings** > **Change size of the EV buffer**. The most stable settings are *16384 / 1*.
 3. Try reinstalling Keppy's Synthesizer.
 
-### Is the driver *still* not working?
-Please report the error here: [Keppy's Driver Issues](https://github.com/KaleidonKep99/Keppy-s-Synthesizer/issues)
+## Is the driver *still* not working?
+Please report the error here: [Issues](https://github.com/KaleidonKep99/Keppy-s-Synthesizer/issues)
