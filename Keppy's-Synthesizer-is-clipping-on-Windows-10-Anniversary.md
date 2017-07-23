@@ -14,4 +14,4 @@ Update to Windows 10 Creators Update, or downgrade to Windows 10 RTM.
 3. Click **Install**.
 
 ## Is the driver *still* not working?
-Please report the error here: [Keppy's Driver Issues](https://github.com/KaleidonKep99/Keppy-s-Synthesizer/issues)
+Please report the error here: [Issues](https://github.com/KaleidonKep99/Keppy-s-Synthesizer/issues)
