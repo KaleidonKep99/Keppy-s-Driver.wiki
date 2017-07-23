@@ -5,13 +5,13 @@ This seems to be an issue with Windows itself, CoolSoft VirtualMIDISynth seems t
 
 Microsoft did some changes to WASAPI (Windows Audio Session API), which influenced the audio quality on some apps, including BASS-based ones.
 
-## Fix 1
+## Fixes
+### Fix 1
 Update to Windows 10 Creators Update, or downgrade to Windows 10 RTM.
-
-## Fix 2
+### Fix 2
 1. Open the *Keppy's Synthesizer Configurator* tool.
 2. Go to **Tools** > **LoudMax installation**.
 3. Click **Install**.
 
-### Is the driver *still* not working?
+## Is the driver *still* not working?
 Please report the error here: [Keppy's Driver Issues](https://github.com/KaleidonKep99/Keppy-s-Synthesizer/issues)
