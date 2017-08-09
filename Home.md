@@ -14,6 +14,11 @@ Here you will find troubleshooting for the driver. Below are the common problems
 **DETAILED SOLUTION**: [Keppy's Synthesizer is clipping on Windows 10 Anniversary](https://github.com/KaleidonKep99/Keppy-s-Synthesizer/wiki/Keppy's-Synthesizer-is-clipping-on-Windows-10-Anniversary)
 <hr />
 
+### If the driver doesn't appear in the MIDI devices list:
+**SOLUTION**: Re-register the driver through the configurator, or reinstall the driver.<br />
+**DETAILED SOLUTION**: [Keppy's Synthesizer disappeared from the MIDI Out list](https://github.com/KaleidonKep99/Keppy-s-Synthesizer/wiki/Keppy's-Synthesizer-disappeared-from-the-MIDI-Out-list)
+<hr />
+
 ### If the MIDI audio jumps or stutters, ruining playback:
 **SOLUTION**: *Solutions vary based on engine used (XAudio2, DirectSound, ASIO, WASAPI). See detailed solution.*<br />
 **DETAILED SOLUTION**: [Keppy's Synthesizer is stuttering](https://github.com/KaleidonKep99/Keppy-s-Synthesizer/wiki/Keppy's-Synthesizer-is-stuttering)
