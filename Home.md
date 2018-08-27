@@ -31,7 +31,7 @@ Here you will find troubleshooting for the driver. Below are the common problems
 
 ### If the audio from the synthesizer sounds flat or unappealing
 **SOLUTION**: Tweak the reverb and chorus to your liking<br />
-**DETAILED SOLUTION**: [OmniMIDI audio sounds flat](https://github.com/KeppySoftware/OmniMIDI/wiki/OmniMIDI's-audio-sounds-flat)
+**DETAILED SOLUTION**: [OmniMIDI audio sounds flat](https://github.com/KeppySoftware/OmniMIDI/wiki/OmniMIDI's-audio-sounds-dull-or-flat)
 
 ## Is the driver *still* not working?
 Please report the error here: [Issues](https://github.com/KeppySoftware/OmniMIDI/issues)
