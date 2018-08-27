@@ -11,4 +11,4 @@ The user is unable to use the synthesizer, since it's missing from the MIDI devi
 - Sound card/Graphics card driver updates.
 
 ## Is the driver *still* not appearing in the list?
-Please report the error here: [Issues](https://github.com/KaleidonKep99/Keppy-s-Synthesizer/issues)
+Please report the error here: [Issues](https://github.com/KeppySoftware/OmniMIDI/issues)
