@@ -2,10 +2,6 @@
 Keppy's Synthesizer makes the audio stutter, how can I fix this?
 
 ## Fix
-### For XAudio users:
-1. Check if the samples per frame rate is set to 100. You can do that by going in *Advanced settings > Change the maximum samples per frame*.
-2. Check if the buffer size fits with the sound card you're currently using. You can check the buffer size value list by going in *Help > Guides > What's the best setting for the buffer?*
-3. Switch to WASAPI.
 ### For DirectSound users:
 1. Try updating your DirectX files through the *DirectX Web Installer*. (You can trigger that by reinstalling Keppy's Synthesizer)
 2. Try increasing the buffer size to 30 or 50.
@@ -20,4 +16,4 @@ Keppy's Synthesizer makes the audio stutter, how can I fix this?
 3. Switch to WASAPI.
 
 ## Is the driver *still* not working?
-Please report the error here: [Issues](https://github.com/KaleidonKep99/Keppy-s-Synthesizer/issues)
+Please report the error here: [Issues](https://github.com/KeppySoftware/OmniMIDI/issues)
