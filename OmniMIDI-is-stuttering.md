@@ -1,5 +1,5 @@
 # Problem
-Keppy's Synthesizer makes the audio stutter, how can I fix this?
+OmniMIDI makes the audio stutter, how can I fix this?
 
 ## Fix
 ### For DirectSound users:
@@ -9,7 +9,6 @@ Keppy's Synthesizer makes the audio stutter, how can I fix this?
 ### For WASAPI users:
 1. Try using a different audio device. You can switch between devices from OmniMIDI itself, by opening the configurator, and by going in the **Settings tab** > **Advanced audio settings** > **Change default audio output**.
 2. If you've chosen to get **exclusive access** to the device, try disabling it, or try increasing the buffer.
-3. Switch to XAudio2.
 ### For ASIO users:
 1. Try using a different ASIO driver. **(Install the demo of FL Studio from there, Image-Line FL Studio. Its driver, FL Studio ASIO, is the most compatible.)
 2. Increase the buffer size in the configurator, or in the ASIO driver's settings program.
